@@ -1,0 +1,451 @@
+Patient ID,Heart Rate,Disease,Disease Match Status,Age,Sex,Circulatory System Comorbidities,Reason
+Patient4,118,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"heart failure, primary pulmonary hypertension",Predefined Case: Severe Asthma and Heart Disease
+Patient6,121,Other obesity,Disease Not Matched,52,Female,"cerebral infarction, heart failure, essential (primary) hypertension",Predefined Case: Obesity and Heart Disease
+Patient1,134,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"heart failure, ischemic heart diseases (i20-i25), atherosclerotic heart disease of native coronary artery",Predefined Case: Hypertension and Heart Disease
+Patient4,117,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"heart failure, primary pulmonary hypertension",Predefined Case: Severe Asthma and Heart Disease
+Patient1,135,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"heart failure, ischemic heart diseases (i20-i25), atherosclerotic heart disease of native coronary artery",Predefined Case: Hypertension and Heart Disease
+Patient3,47,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,131,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,134,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, heart failure, ischemic heart diseases (i20-i25)",Predefined Case: Hypertension and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,108,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, heart failure, ischemic heart diseases (i20-i25)",Predefined Case: Hypertension and Heart Disease
+Patient2,106,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"cerebral infarction, acute myocardial infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient3,45,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,120,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"heart failure, primary pulmonary hypertension",Predefined Case: Severe Asthma and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,137,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, heart failure, ischemic heart diseases (i20-i25)",Predefined Case: Hypertension and Heart Disease
+Patient1,126,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient5,112,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,117,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,130,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.90
+Patient1,113,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,94,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.90
+Patient1,135,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,130,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,118,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient4,121,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,126,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,131,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,106,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,48,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,128,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient6,123,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,112,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,112,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,131,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,121,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,114,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,138,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,101,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,130,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,126,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,118,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,101,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,51,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,125,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,137,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,111,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,138,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,107,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,50,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,129,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,122,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,126,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,111,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,130,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,138,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,112,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,116,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,113,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,51,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,127,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,45,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,107,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,127,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,112,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,129,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,106,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,114,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,129,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,138,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,110,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,108,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient4,121,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,110,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,126,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,119,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,116,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,46,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,116,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,137,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,138,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,127,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,135,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,116,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,117,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient5,115,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,116,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,134,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,134,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,94,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,113,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,135,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,137,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,127,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient3,91,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,122,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,124,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,130,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,139,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,136,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,120,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,108,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient3,47,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,123,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,114,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,122,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,121,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,107,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,120,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,114,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,137,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,113,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,129,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,131,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,123,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,114,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,103,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,106,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient3,50,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient5,112,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,112,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,128,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,132,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,46,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,130,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,106,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,49,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,137,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,116,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,125,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,112,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,130,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,118,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,128,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,123,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,118,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,132,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,129,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,126,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,115,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,112,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,113,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,113,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,108,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,117,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,130,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,111,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,112,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,137,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,126,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,114,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,128,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,50,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,127,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,120,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,138,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,118,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,123,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,116,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,49,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,127,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,114,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,122,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,128,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,111,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,136,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,47,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,120,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient3,50,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,127,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,127,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,109,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,128,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,137,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,111,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,117,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,114,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,124,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,103,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,110,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient8,135,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,131,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,115,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,126,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,118,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,106,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient4,119,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,122,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,107,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,119,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,115,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,119,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,113,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,126,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,94,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,137,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient3,48,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,130,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,138,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,106,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,117,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,112,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,121,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,112,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,115,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,125,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,112,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,111,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,125,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,130,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,54,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,120,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,119,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,131,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,128,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,113,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,138,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,91,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,117,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,118,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,110,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient3,47,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,122,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,137,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,45,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,119,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,116,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient6,116,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient1,108,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,46,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,115,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,104,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,116,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,120,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,133,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,94,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,129,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,125,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,120,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,113,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,119,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,128,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,121,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,110,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient4,121,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,112,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,112,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,126,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient4,130,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,122,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,108,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,130,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,131,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,101,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,51,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,130,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,117,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,118,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,136,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,118,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,49,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,111,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,125,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,135,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,119,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,129,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,126,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,123,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,119,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,120,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,135,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,108,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,46,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient5,119,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,106,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,127,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient3,50,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,121,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,107,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,123,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,119,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient2,107,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient3,54,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,113,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,120,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,114,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,124,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,130,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,109,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,92,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,128,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,132,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient2,107,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient6,124,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,114,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,113,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,105,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,121,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient5,120,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient8,131,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient3,45,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,116,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,128,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,133,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,113,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,115,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,140,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient3,51,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,128,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,118,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,128,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,138,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,129,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,111,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,130,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,137,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,137,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,130,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,111,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,127,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,137,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,114,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,112,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,135,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,110,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,123,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,122,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,139,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,123,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient6,117,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,133,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,116,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,107,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient3,95,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,120,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,134,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,111,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,114,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,113,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,128,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,117,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,122,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,121,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,140,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,118,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,106,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient3,50,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient6,111,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,135,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,122,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient2,110,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient3,47,Chronic kidney disease (CKD),Disease Not Matched,55,Male,heart failure,Predefined Case: Chronic Kidney Disease and Heart Disease
+Patient4,124,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,124,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,131,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,106,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient5,115,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,113,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,125,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient2,108,Type 2 diabetes mellitus with ketoacidosis,Disease Not Matched,70,Female,"acute myocardial infarction, cerebral infarction",Predefined Case: Diabetes and Cardiovascular Disease
+Patient4,117,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient6,116,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,129,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,133,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,125,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient8,128,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,140,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,128,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
+Patient5,113,Atrial septal defect,Disease Not Matched,45,Male,heart failure,Predefined Case: Heart Defects and Heart Disease
+Patient6,116,"Obesity, class 1",Disease Not Matched,52,Female,"cerebral infarction, essential (primary) hypertension, heart failure",Predefined Case: Obesity and Heart Disease
+Patient8,137,Cardiomyopathy,Matched Disease: Cardiomyopathy,65,Male,None,Similarity Fallback: 0.98
+Patient1,123,Essential (primary) hypertension,Matched Disease: Essential (primary) hypertension,70,Male,"atherosclerotic heart disease of native coronary artery, ischemic heart diseases (i20-i25), heart failure",Predefined Case: Hypertension and Heart Disease
+Patient4,124,Chronic obstructive pulmonary disease with (acute) exacerbation,Disease Not Matched,50,Female,"primary pulmonary hypertension, heart failure",Predefined Case: Severe Asthma and Heart Disease
